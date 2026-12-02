@@ -2,7 +2,7 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('/Users/andrewowen/Downloads/Hart-Trophy-Prediction/Hart-Trophy-Prediction/data/processed/hart_voting_fixed.csv')
+df = pd.read_csv('data/processed/merged_data.csv')
 
 
 #c1: the place - idrk if this one is needed or matter although it does have the winner value in it 
