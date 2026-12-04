@@ -35,3 +35,5 @@ assert not df.duplicated(subset=["season", "player_id"]).any(), "duplicate playe
 
 df.to_csv("data/processed/clean_data.csv", index=False)
 print("Saved clean_data.csv:", df.shape[0], "rows,", df.shape[1], "columns")
+
+#written with help of claude 
